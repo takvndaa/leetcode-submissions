@@ -1,0 +1,13 @@
+from typing import List
+
+
+def create_list_of_odds(n: int) -> List[int]:
+    lst = [x for x in range(1, n + 1) if x % 2 == 1]
+    return lst
+
+
+# do not modify below this line
+print(create_list_of_odds(1))
+print(create_list_of_odds(5))
+print(create_list_of_odds(6))
+print(create_list_of_odds(10))
